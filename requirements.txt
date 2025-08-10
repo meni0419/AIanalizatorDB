@@ -1,3 +1,6 @@
+langchain-openai
+langchain
+langchain-community
 flask
 flask-session
 werkzeug
